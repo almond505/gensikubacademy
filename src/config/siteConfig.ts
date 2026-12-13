@@ -20,6 +20,11 @@ export const SITE_LINKS: SiteLinks = {
   contactName: "เควิน",
 };
 
+export function assetUrl(path: string): string {
+  const base = import.meta.env.BASE_URL || "/";
+  return `${base}${path.replace(/^\/+/, "")}`;
+}
+
 export function getB2CLink(keyword: string): string {
   const cleanId = SITE_LINKS.lineOaId.trim();
   if (!cleanId) {
@@ -59,7 +64,7 @@ export const OFFERS: OfferItem[] = [
     originalPrice: "฿1,190",
     keyword: "GUIDE1",
     ctaLabel: "จองสิทธิ์ Early Bird ฿790",
-    coverImage: "/images/guide-1-cover.png",
+    coverImage: assetUrl("images/guide-1-cover.png"),
     highlights: [
       "เวิร์กโฟลว์สร้างภาพและวิดีโอสินค้าระดับแบรนด์แบบทำตามทีละขั้น",
       "ชุด Prompt ภาษาไทยพร้อมก๊อปใช้งานได้ทันที ไม่ต้องงมคำสั่งเอง",
@@ -77,7 +82,7 @@ export const OFFERS: OfferItem[] = [
     originalPrice: "฿3,990",
     keyword: "BUNDLE",
     ctaLabel: "รับสิทธิ์ Early Access ฿2,490",
-    coverImage: "/images/bento-workflow.png",
+    coverImage: assetUrl("images/bento-workflow.png"),
     featured: true,
     highlights: [
       "เข้าเรียน Guide #1 ทันทีที่เปิดรอบ พร้อมล็อกสิทธิ์ Guide #2 อัตโนมัติ",
@@ -95,7 +100,7 @@ export const OFFERS: OfferItem[] = [
     price: "Waitlist Only",
     keyword: "WAITLIST2",
     ctaLabel: "ลงทะเบียน Waitlist ฟรี",
-    coverImage: "/images/guide-2-cover.png",
+    coverImage: assetUrl("images/guide-2-cover.png"),
     highlights: [
       "วิธีวาง Position ช่องให้แบรนด์อยากทักมาจ้าง โดยไม่ต้องรอผู้ติดตามหลักแสน",
       "โครงสร้าง Rate Card และวิธีปิดดีลสปอนเซอร์แบบมืออาชีพ",
@@ -148,37 +153,37 @@ export const TRUSTED_BRANDS: TrustedBrand[] = [
   {
     id: "parameter-thailand",
     name: "Parameter Thailand",
-    logoPath: "/assets/brands/parameter-thailand.png",
+    logoPath: assetUrl("assets/brands/parameter-thailand.png"),
   },
   {
     id: "its-always-saturday",
     name: "Its Always Saturday",
-    logoPath: "/assets/brands/its-always-saturday.png",
+    logoPath: assetUrl("assets/brands/its-always-saturday.png"),
   },
   {
     id: "kai-grooming",
     name: "Kai Grooming",
-    logoPath: "/assets/brands/kai-grooming.png",
+    logoPath: assetUrl("assets/brands/kai-grooming.png"),
   },
   {
     id: "i-wanna-eat-yogurt",
     name: "I Wanna Eat Yogurt",
-    logoPath: "/assets/brands/i-wanna-eat-yogurt.png",
+    logoPath: assetUrl("assets/brands/i-wanna-eat-yogurt.png"),
   },
   {
     id: "350-cleanfood",
     name: "350 Cleanfood",
-    logoPath: "/assets/brands/350-cleanfood.png",
+    logoPath: assetUrl("assets/brands/350-cleanfood.png"),
   },
   {
     id: "soleelle",
     name: "Soléelle",
-    logoPath: "/assets/brands/soleelle.png",
+    logoPath: assetUrl("assets/brands/soleelle.png"),
   },
   {
     id: "jaaja-band",
     name: "Jaaja Band",
-    logoPath: "/assets/brands/jaaja-band.png",
+    logoPath: assetUrl("assets/brands/jaaja-band.png"),
   },
 ];
 

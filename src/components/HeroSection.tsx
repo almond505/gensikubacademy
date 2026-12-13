@@ -1,6 +1,6 @@
 import { useRef } from "react";
 import { motion, useScroll, useTransform } from "motion/react";
-import { getB2CLink } from "../config/siteConfig";
+import { assetUrl, getB2CLink } from "../config/siteConfig";
 import { KineticButton } from "./ui/KineticButton";
 import { SpotlightCard } from "./ui/SpotlightCard";
 
@@ -115,7 +115,7 @@ export function HeroSection() {
           >
             <SpotlightCard highlight innerClassName="p-2">
               <img
-                src="/images/hero-showcase.png"
+                src={assetUrl("images/hero-showcase.png")}
                 alt="ตัวอย่างผลงานวิดีโอโฆษณาและคอนเทนต์ AI ของ GENSI kub ACADEMY"
                 className="aspect-[4/5] w-full rounded-[calc(1.75rem-0.75rem)] object-cover"
               />

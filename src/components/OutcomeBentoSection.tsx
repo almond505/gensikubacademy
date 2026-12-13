@@ -6,7 +6,7 @@ import {
   TrendUp,
   PlayCircle,
 } from "@phosphor-icons/react";
-import { BENTO_OUTCOMES, type BentoOutcome } from "../config/siteConfig";
+import { BENTO_OUTCOMES, assetUrl, type BentoOutcome } from "../config/siteConfig";
 import { SpotlightCard } from "./ui/SpotlightCard";
 
 const SPRING_TRANSITION = {
@@ -139,7 +139,7 @@ export function OutcomeBentoSection() {
               <SpotlightCard highlight className="h-full">
                 <div className="relative h-full min-h-[320px] overflow-hidden md:min-h-[360px]">
                   <img
-                    src="/images/bento-workflow.png"
+                    src={assetUrl("images/bento-workflow.png")}
                     alt={heroOutcome.title}
                     className="h-full w-full object-cover transition-transform duration-700 ease-[cubic-bezier(0.32,0.72,0,1)] group-hover:scale-105"
                     loading="lazy"

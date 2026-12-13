@@ -3,7 +3,7 @@ import {
   LinkSimple,
   Phone,
 } from "@phosphor-icons/react";
-import { SITE_LINKS, getB2CLink } from "../config/siteConfig";
+import { SITE_LINKS, assetUrl, getB2CLink } from "../config/siteConfig";
 import { KineticButton } from "./ui/KineticButton";
 import { SpotlightCard } from "./ui/SpotlightCard";
 
@@ -48,7 +48,7 @@ export function Footer() {
         <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-8">
           <div>
             <img
-              src="/assets/gensi-logo.png"
+              src={assetUrl("assets/gensi-logo.png")}
               alt="GENSI kub ACADEMY"
               className="h-9 w-auto object-contain"
             />

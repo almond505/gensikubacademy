@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { AnimatePresence, motion } from "motion/react";
-import { getB2CLink } from "../config/siteConfig";
+import { assetUrl, getB2CLink } from "../config/siteConfig";
 import { KineticButton } from "./ui/KineticButton";
 
 const NAV_LINKS = [
@@ -35,7 +35,7 @@ export function Navbar() {
             aria-label="GENSI kub ACADEMY Home"
           >
             <img
-              src="/assets/gensi-logo.png"
+              src={assetUrl("assets/gensi-logo.png")}
               alt="GENSI kub"
               className="h-8 w-auto object-contain"
             />
